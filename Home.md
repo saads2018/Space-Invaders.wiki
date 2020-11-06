@@ -6,16 +6,16 @@
 |Vision|
 |----------|
 |**What is your motivation for creating the product?**|
-|ADD INFO HERE|
+|ADD INFOR HERE|
 |**Which positive change should it bring about?**|
 |ADD INFO HERE|
 
 |Target Group|
 |----------|
 |**Which market or market segment does the product address?**|
-|ADD INFO HERE|
+|The market segment that this product addresses is the video game market. The video game market is valued at $151 billion and is expected to grow about 12% over the course of the next 7 years. This market has been growing for some time know and shows no signs of slowing down, this market with its success also contains a lot of competitors. This segment is going to go on for a long time and will not diminish any time soon.|
 |**Who are the target customers and users?**|
-|ADD INFO HERE|
+|The target customers and users for this product are people who enjoy laying back and playing games. The target is going to be young people, young adults and adults, people who are going to dive deep playing video games and who love a sniff of late 70s and 80s gaming. Other customers and users that we can target are people who enjoy old-school fun and who like to collect and relive experiences from their youth.|
 
 |Needs|
 |----------|
