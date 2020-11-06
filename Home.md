@@ -6,9 +6,9 @@
 |Vision|
 |----------|
 |**What is your motivation for creating the product?**|
-|ADD INFOR HERE|
+|The motivation for our group to work on this replica of a Space Invaders game was the classic Space Invades itself. The game was very popular back in late 1900s and revolutionized gaming when it was launched. It is what inspired a lot of game developers and gamers alike to both build and play games. On the other hand, we have had experience in our previous projects on how to work with space invaders type games which provides us with more information to code and influence different aspects of the game. For the reasons mentioned, this game is the perfect game to work on and add additional features to.|
 |**Which positive change should it bring about?**|
-|ADD INFO HERE|
+|With additional features added to the game such as difficulty levels, different types of spaceships, and the main menu, the game will become more interactive and more fun to play. The different levels are gonna provide more challenge to the player while the scoreboard feature will make player try for higher scores. The different spaceships will introduce a customization aspect while the main menu will allow the players to have a better interaction with game.|
 
 |Target Group|
 |----------|
