@@ -192,4 +192,12 @@ The last part of the DAD lifecycle is the transition phase which is basically ex
 
 ![dvp](https://user-images.githubusercontent.com/71264405/98459816-5275be00-21d9-11eb-9393-999a53e1aead.jpg)
 
+# Other Project Details
+
+1. Team Makeup (Resourcing Plan)
+
+In order for our project to work effectively and function smoothly, there needs to be a team that is assigned the roles with deadlines and work together to ensure success. Our team consists of three members with Saad Sultan being the team leader, while Nirodha and Saud Sultan are part of the development team. The other crucial member of the project is the product owner who decides what the project needs or what additional features need to be implemented in our Space Invaders game.
+
+The product owner is responsible for setting and finalizing the requirements of the game that the team needs to implement. They are also responsible for providing the team with adequate feedback during the construction phase so that they do not go off track. The team leader has the job of making sure the project is being carried out properly and the developers are following the release plan so that all steps in development lifecycle progress without any hindrances. Additionally, Saad will keep in contact with the product thus maintaining regular communication between the team and the owner. Saud and Nirodha will take part in adding features and coding the program to make it functional with the team leader. Resources that this project will rely on are mostly free online ones such as stack overflow or w3w schools for issues or information, visual studio for writing and editing code, GitHub for sharing code with each other, and finally slack for informative and conclusive group meetings.
+
 
