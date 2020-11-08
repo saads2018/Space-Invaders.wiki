@@ -89,5 +89,22 @@ To prevent this problem we will have to document the plan and the commands given
 
 **Magnitude**: 3.75
 
+# Assumptions
+
+a. The project's team members will not change through the entirety of this project.
+
+b. This project coding will be done via the C# programming language.
+
+c. The C# implementation will be done through Microsoft Visual Studio.
+
+d. A GitHub repository will be created, on which group members will share work until the end period.
+
+e. The goal and scope of this project will not hinder or change through the entirety of the project.
+
+f. The proposed additions to the project may be altered, increased or reduced.
+
+g. This project will remain a DAD project and will follow its exact methodology and process. 
+
+
 
 
