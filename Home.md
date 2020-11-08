@@ -181,6 +181,15 @@ f. The proposed additions to the project may be altered, increased or reduced.
 
 g. This project will remain a DAD project and will follow its exact methodology and process. 
 
+# Software Development Process
+
+The Disciplined Agile Delivery Lifecycle is the chosen process which we will use to develop our project in the most effective and efficient way possible. This lifecycle in general is used by developers to describe how a project will progress throughout the development of the project as in what steps will it take, what phases will it go through, and generally give a bigger picture of the whole process. It follows three main phases which consist of the inception phase, the construction phase, and finally the transition phase. 
+
+The beginning phase, also called the inception phase mainly concerns the planning part of the life cycle. It involves setting the objectives, the way through which the process will be achieved, what problems the project could face. The product owner provides us with recommended additions that can be added to the project. It is in the inception phase where the vision of the project is set thus creating documents such as the vision document, and the vision board. They cover the scope of the project, risks, assumptions, architecture, release plan etc. Our objective is a space invaders replica that will be enhanced with various improvements in order to make the game more interactive and fun to play. This phase sets a clear direction for the group setting a clear path for developers of the project. 
+
+The bulk part of the life cycle is the construction phase where the project actually gets developed. It is in this phase where the projects starts to take shape as we will start implementing the different additional features such as creating a main menu, adding difficulty levels, and providing the player with different options for choosing different types of spaceships. The product owner will also be kept in contact to make sure that the project is headed in the right direction. Finally, the project will also be rigorously tested over and over again for error prevention.
+The last part of the DAD lifecycle is the transition phase which is basically explained by the title itself as it means that the project transitions from a work-in-progress project to one that is able to be used by users. For our project, we will check for errors, issues, interface, and finally make sure that the user can interact with the game effectively and smoothly. 
+
 
 
 
