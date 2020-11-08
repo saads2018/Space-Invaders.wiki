@@ -190,6 +190,6 @@ The beginning phase, also called the inception phase mainly concerns the plannin
 The bulk part of the life cycle is the construction phase where the project actually gets developed. It is in this phase where the projects starts to take shape as we will start implementing the different additional features such as creating a main menu, adding difficulty levels, and providing the player with different options for choosing different types of spaceships. The product owner will also be kept in contact to make sure that the project is headed in the right direction. Finally, the project will also be rigorously tested over and over again for error prevention.
 The last part of the DAD lifecycle is the transition phase which is basically explained by the title itself as it means that the project transitions from a work-in-progress project to one that is able to be used by users. For our project, we will check for errors, issues, interface, and finally make sure that the user can interact with the game effectively and smoothly. 
 
-
+![dvp](https://user-images.githubusercontent.com/71264405/98459816-5275be00-21d9-11eb-9393-999a53e1aead.jpg)
 
 
