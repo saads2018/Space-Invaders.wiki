@@ -57,6 +57,9 @@ List of features that were proposed to be developed and added to the game:-
 * New sound effects
 * Display high score of the player
 
+**Use Case Diagram:**
+
+![SWE20001_DT_7_Use_Case](https://user-images.githubusercontent.com/55313654/98459499-57853e00-21d6-11eb-87be-7c0bdf2235f2.png)
 
 # Risks
 
