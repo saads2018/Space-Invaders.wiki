@@ -34,6 +34,30 @@ This is a project that has coding in it, we have to program using C# so in order
 
 Meeting sessions will have three members in it. There are going to be discussions made, points heard and solutions resulted. We are not going to make the meeting formal with a ton of principles and regulations. The meeting will be held in a safe space with friendly, open and frank conversations. This will help increase the level of communication in a meeting with everyone feeling confident about what they are saying.
 
+# Scope/Initial Requirments
+
+There are a number of features that are to be added on to the existing game. These will be implemented aside from the already existing gameplayer features of the original game. The scope of the project isn’t too large with about 8 features needed to be implemented into the game. 
+
+There are 3 major stakeholders involved in the project :
+
+* Project Owner:- Provides needed funding to the project development and provides feedback on the features being implemented.
+
+* Product Development Team(3 members):- In charge of implementing all the features proposed into the game and taking feedback from product owners to improve the product.
+
+* User/Player:- People who play the game and provide feedback on the game. 
+
+List of features that were proposed to be developed and added to the game:-
+
+* New and improved start menu
+* Customization of the player ship (colors/ship type)
+* Additional lives for player
+* Bonus effects for the player if he/she survives a certain amount of time
+* Increased difficulty level options
+* Improved UI
+* New sound effects
+* Display high score of the player
+
+
 # Risks
 
 The table with risks, presented below have been analyzed using the DAD methods. The risks have been carefully analyzed and then stated.
