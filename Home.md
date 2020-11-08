@@ -194,10 +194,17 @@ The last part of the DAD lifecycle is the transition phase which is basically ex
 
 # Other Project Details
 
-1. Team Makeup (Resourcing Plan)
+## 1. Team Makeup (Resourcing Plan)
 
 In order for our project to work effectively and function smoothly, there needs to be a team that is assigned the roles with deadlines and work together to ensure success. Our team consists of three members with Saad Sultan being the team leader, while Nirodha and Saud Sultan are part of the development team. The other crucial member of the project is the product owner who decides what the project needs or what additional features need to be implemented in our Space Invaders game.
 
 The product owner is responsible for setting and finalizing the requirements of the game that the team needs to implement. They are also responsible for providing the team with adequate feedback during the construction phase so that they do not go off track. The team leader has the job of making sure the project is being carried out properly and the developers are following the release plan so that all steps in development lifecycle progress without any hindrances. Additionally, Saad will keep in contact with the product thus maintaining regular communication between the team and the owner. Saud and Nirodha will take part in adding features and coding the program to make it functional with the team leader. Resources that this project will rely on are mostly free online ones such as stack overflow or w3w schools for issues or information, visual studio for writing and editing code, GitHub for sharing code with each other, and finally slack for informative and conclusive group meetings.
 
+## 2. Communication Plans
+
+Through online resources, we should be able to communicate in various ways with each other. The most commonly used method by our group even in recent assignments is the through slack. This website allows us to communicate through a chat system, as well as post images and other types of media in order to share our work. We will utilize daily scrum meetings in order to maintain constant communication and make sure everyone is up to speed with the tasks at hand and the development process. Thus slack will be crucial for our communication agenda. 
+
+However in order for face-to-face communication to occur in this project, we plan to use the services of Microsoft Teams so communication can occur in the most effective way possible. The service will allow us to not only stream live face-to-face meetings with each other and the product owner but also record the meeting to be viewed later by the group members. The group can conduct quick sessions to ensure none of the tasks are misunderstood and assigned properly. 
+
+Lastly, the use of GitHub is going to be very important to the group’s project. This platform will allow us to both share and edit the same codes. Without GitHub, there will be no shared repository for all the members to access and edit, also the product will not be able to examine the progress of the Space Invaders game. Thus, this is perhaps the most important communication process as the other two have many alternatives.  
 
