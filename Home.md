@@ -1,6 +1,19 @@
 
 Welcome to the Space Invaders Game!!!
 
+# Problem
+
+Video games and the gaming industry has been a big part of people’s culture for a long time and in recent years it has become even more significant with an overwhelming amount of games being released each year coupled with the rise of esports throughout the past decade. 
+As a result of this, video games have matured to become a cultural touchstone extending its relevance way beyond the scope that early games reached.
+
+But with such a large amount of games being developed and published by so many companies over the easier, most people have forgotten about the older generations of games, specifically arcade games and early console games from the 1980s to the ’90s. These games which lay the foundation for games to come are at the risk of being forgotten and last forever. The product which the team plans to develop and promote aims to give a chance for people especially children and teenagers to try out one of these classic games and appreciate the effort that the developers have put into evolving games into the current state it is throughout the years. 
+
+The product that is to be developed is an existing program and currently has some problems/limitations. Although the core gameplay mechanics have no problems, we wanted to give it a modern twist while keeping the essence of the classic arcade game that people loved.
+This is done because there is a problem of people, especially the younger generations of gamers being hesitant to try out old games as they feel as if they are inferior or poorly made compared to large-scale, high-performance games nowadays. In order to overcome this, our team plans to include features such as customization options and additional player lives into the game to make it more fun and lively to the player.
+
+After the improvements are implemented and the product owner's approval is validated, the product will be ready to be deployed for the users to play.
+
+
 # Initial Architecture
 
 ## MVC Model
