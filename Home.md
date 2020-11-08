@@ -1,6 +1,16 @@
 
 Welcome to the Space Invaders Game!!!
 
+# Executive Summary
+
+Space Invaders which was released all the way back in 1978 is not only a classic but also one of the most famous games of all time. It has inspired developers and gamers alike to create games, becoming the inspiration for games such as Atari's Asteroids, and Galaga as they are designed based on space invader’s interface. We chose this game as we think it represents old school gaming and is appealing to audiences of the current generation as well. However we plan to add a modern spin to the game so that it's more suited for the current era but enough so that it does not lose its retro aspect. 
+
+Space Invaders, originally, was built by Tomohiro Nishikado for the Taito 8080 arcade system. It involves the player controlling a spaceship which they are only allowed to move sideways and shoot lasers out of. The goal is basically to destroy all the enemy spaceships using lasers. The player can use obstacles between the enemy spaceships to protect themselves from enemy lasers. The player is given a set of lives and the score of the player increments each time an enemy spaceship is destroyed. 
+
+Through the Disciplined Agile Delivery process or DAD in short, which is mainly made use of as it helps teams to make easy and simple process decisions, we plan to divide our project and accomplish this task. The Disciplined Agile Delivery is divided into three phases. The first is the inception phase where the decision for what kind of features to be added is made and the product owner is consulted to get feedback and finally finalize objectives for the project. The construction phase deals with the construction of the code as in adding features such as a powerup ability. The powerup ability demonstrates one of the ways how our group is modernizing the game as it was not available in the original version of the game. Finally, the transition phase will finalize and release the game.
+
+This report will describe the different aspects of the project such as exploring the risks the project can have, the assumptions that we have to make, It describes the initial architecture the program will follow, the scope of the project as in exactly what additions are to be made to the game, the release plan we intend to follow to maintain a specific timetable and meet deadlines for each part of the development process, and the problem we are trying to solve. It will also explore the roles of each team member and the product owner along with the resources required or needed to complete the program. 
+
 # Problem
 
 Video games and the gaming industry has been a big part of people’s culture for a long time and in recent years it has become even more significant with an overwhelming amount of games being released each year coupled with the rise of esports throughout the past decade. 
