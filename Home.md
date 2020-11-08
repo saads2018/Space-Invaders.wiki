@@ -61,6 +61,12 @@ List of features that were proposed to be developed and added to the game:-
 
 ![SWE20001_DT_7_Use_Case](https://user-images.githubusercontent.com/55313654/98459499-57853e00-21d6-11eb-87be-7c0bdf2235f2.png)
 
+# Release Plan
+
+The image below displays the release plan set up for the program, the complete development is done over 4 weeks and is separated into phases.
+
+![SWE20001_DT_7_Gantt_Chart](https://user-images.githubusercontent.com/55313654/98459549-de3a1b00-21d6-11eb-9b0f-2a422f6f50c7.PNG)
+
 # Risks
 
 The table with risks, presented below have been analyzed using the DAD methods. The risks have been carefully analyzed and then stated.
