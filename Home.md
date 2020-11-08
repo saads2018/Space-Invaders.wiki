@@ -1,8 +1,28 @@
 
 Welcome to the Space Invaders Game!!!
 
+# Initial Architecture
+
+## MVC Model
+
+The high level architecture that we picked for this project is the MVC model or better known as the Model-View Controller model. We pick this interface because we realize that we have this game which will have a user interface which can be interacted with by the user. To make sure we implement the user interface the right way with proper attributes and with proper functionalities we have to make sure we are really involved with the project, so that is why we pick the Model-View Controller model. In this model there are 3 main elements that have been connected in order to separate and divide the base program logic into  equal sections. Each element deals with a specific aspect, this helps us scale up the project and really extend it, which in this case is our main task. Team members will be able to work independently without interfering with others work, this will help maintain the sanctity of the program. Independence will allow them to focus on their program and not be too involved in each other's work. The 3 components are model, view and the controller.
+
+To get into the specifics of the game and how it relates to the three components, we know that the model is the classes that we are making in the program. The classes will hold the operations and they will include how the game works, what will it do and where the code will be implemented. The view part of the architecture obviously relates to the user interface. This is the part that is seen by the user, this part is not something we have to work from nothing, some part of the UI has already been created we just have to improve and extend it. The decisions and extensions will help make the UI more accessible, effective and flexible. Lastly, we have the controller component which basically is going to be dependent on the user meaning the controller is the inputs by the user. So, in this case the left, right and space will be the inputs, the outcome of these commands will depend on us, the outcome will be what we implement.
+ 
+## Initial Workbench
+
+In this case we chose a GitHub repository of a game with a pre-built GUI, which we now have to alter and extend with proposed features. We will have to fix any errors the program  presents and then carefully put in our extensions around it. All in all, we will have to put work in to match our scope and goals.
+
+## Modelling Solutions
+
+This is a project that has coding in it, we have to program using C# so in order to represent all the classes that will be made, all the fields that will be made and all the methods that will be made. The perfect modelling solution is the UML diagram as it will represent all the functions and fields and it will also do a really good job in representing the relationships between the classes. This UML diagram is one that all the members are familiar with and will be able to make easily. Further on in the project other models may also play a big part but for now the UML diagram is the option we have chosen.
+
+## Modelling Strategies
+
+Meeting sessions will have three members in it. There are going to be discussions made, points heard and solutions resulted. We are not going to make the meeting formal with a ton of principles and regulations. The meeting will be held in a safe space with friendly, open and frank conversations. This will help increase the level of communication in a meeting with everyone feeling confident about what they are saying.
 
 # Risks
+
 The table with risks, presented below have been analyzed using the DAD methods. The risks have been carefully analyzed and then stated.
 
 ### Risk #1
