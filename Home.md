@@ -208,3 +208,8 @@ However in order for face-to-face communication to occur in this project, we pla
 
 Lastly, the use of GitHub is going to be very important to the group’s project. This platform will allow us to both share and edit the same codes. Without GitHub, there will be no shared repository for all the members to access and edit, also the product will not be able to examine the progress of the Space Invaders game. Thus, this is perhaps the most important communication process as the other two have many alternatives.  
 
+## 3. Escalation Procedures
+
+These procedures are created to ensure that problems, arguments, or discussions do not escalate and end up affecting the project and its members in a negative way. One of the ways that the group members can resolve any serious issues is through an open discussion between the all members so that the issue can be acknowledged and discussed properly and calmly without much delay. The other procedure can be to contact the product owner for feedback or advice regarding the certain issue so that there is a governing figure to de-escalate situations. Any member who does not complete the tasks assigned before their deadlines shall be given strikes and eventually removed from the team if their behavior remains the same. These types of procedures will make sure the group stays intact and accomplishes the project on time and to its fullest extent.
+
+
